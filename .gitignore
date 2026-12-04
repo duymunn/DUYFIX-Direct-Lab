@@ -1,0 +1,33 @@
+# Local test output / diagnostics
+evidence/
+output/
+logs/
+*.log
+*.etl
+*.evtx
+
+# Licensing and customer information
+*.cil
+*.cilx
+*.iid
+*.cid
+*.pkey
+*product-key*
+*activation-secret*
+
+# Credentials and tokens
+.env
+.env.*
+*.secret
+*.secrets
+*.pem
+*.pfx
+*.p12
+credentials*.json
+token*.json
+
+# User-specific settings
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
